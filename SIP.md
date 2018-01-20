@@ -1,5 +1,5 @@
 # Configuration Options
-In file /etc/config/mmpbx-global-modal.lp
+In file /www/docroot/modals/mmpbx-global-modal.lp
 
     local sipnet_options = {                                                                                                  
         canEdit = true,                                                                                                       
@@ -10,7 +10,7 @@ In file /etc/config/mmpbx-global-modal.lp
         sorted = "user_friendly_name",                                                                                        
     }
 
-In file /etc/config/mmpbx-profile-modal.lp
+In file /www/docroot/modals/mmpbx-profile-modal.lp
 
     local sip_options = {                                                                                    
         tableid = "sip_profile",                                                                         
